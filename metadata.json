@@ -1,0 +1,5 @@
+{
+  "name": "NeuroGlitch Designer",
+  "description": "A generative video art tool inspired by TouchDesigner. Upload a video to remix it with AI-driven generative effects like Feedback Loops, Blob Tracking, and Reaction Diffusion.",
+  "requestFramePermissions": []
+}
